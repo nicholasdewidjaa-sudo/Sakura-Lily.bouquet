@@ -70,14 +70,6 @@ Beberapa konstanta di bagian atas `sakura_lily.py` bisa langsung diedit kalau ma
 
 Kalau ingin mengubah warna bunga, posisi lili, atau kecepatan kamera *zoom-in*, bisa langsung cek `build_static()`, `Lilies.FLOWERS`, dan method `Scene.camera(t)`.
 
-## Struktur File
-
-```text
-.
-├── sakura_lily.py   # Skrip utama animasi buket
-└── README.md        # Dokumentasi ini
-```
-
 ## Lisensi
 
 Bebas dipakai, diubah, atau dibagikan untuk belajar maupun proyek pribadi.
